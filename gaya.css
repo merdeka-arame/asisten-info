@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light dark;
+  --latar: #fbfaf7;
+  --tinta: #22261f;
+  --redup: #5d6558;
+  --garis: #dcdcd2;
+  --aksen: #1f6b4a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --latar: #161a16;
+    --tinta: #e8ebe4;
+    --redup: #a3ab9d;
+    --garis: #343b33;
+    --aksen: #7fd1a8;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--latar);
+  color: var(--tinta);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main,
+footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  padding-top: 3.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 2.75rem 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+p,
+ul {
+  margin: 0.5rem 0 1rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin: 0.4rem 0;
+}
+
+a {
+  color: var(--aksen);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--aksen);
+  outline-offset: 3px;
+}
+
+.pembuka {
+  margin-top: 0.75rem;
+  color: var(--redup);
+  font-size: 1.1875rem;
+}
+
+dl {
+  margin: 1rem 0;
+  border-top: 1px solid var(--garis);
+}
+
+dl > div {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--garis);
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0.15rem 0 0;
+  color: var(--redup);
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-bottom: 3rem;
+  color: var(--redup);
+  font-size: 0.9375rem;
+}
+
+footer p:first-child {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--garis);
+}
